@@ -1,0 +1,21 @@
+"""
+Задача 12-10. Отсортирован ли
+
+Напишите функцию is_sorted(items), которая возвращает True, если список
+отсортирован по неубыванию (равные соседи допустимы), иначе False.
+
+Примеры
+--------
+is_sorted([1, 2, 2, 3]) → True
+is_sorted([1, 3, 2])    → False
+"""
+
+
+def is_sorted(items):
+    for i in range(len(items) - 1):
+        if items[i] > items[i + 1]:
+            return False
+    return True
+
+print(is_sorted([1, 2, 2, 3]))
+print(is_sorted([1, 3, 2]))
